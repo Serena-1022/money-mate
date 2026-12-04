@@ -1,0 +1,13 @@
+{
+  "name": "money-mate",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.15" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "test": "npm run build && node --test tests/model.test.mjs",
+    "test:e2e": "node --test tests/browser.test.mjs"
+  }
+}
